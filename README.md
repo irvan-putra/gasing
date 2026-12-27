@@ -32,4 +32,6 @@ This contains everything you need to run your app locally.
 
 ---
 
+The work on this repository is tracked in its [issues](https://github.com/irvan-putra/gasing/issues).
+
 Built with AI assistance (Instinct, Google Gemini (via AI Studio) and others). Not everything has been reviewed by Irvan.
