@@ -175,7 +175,7 @@ const files = [...totals.entries()]
   .sort((a, b) => a.url.localeCompare(b.url));
 const covered = files.reduce((n, f) => n + f.covered, 0);
 const total = files.reduce((n, f) => n + f.total, 0);
-console.log(`browser coverage (aiq): ${files.length} modules, ranges ${covered}/${total}`);
+console.log(`browser coverage (gasing): ${files.length} modules, ranges ${covered}/${total}`);
 for (const f of files) console.log(`  ${new URL(f.url).pathname} ${f.covered}/${f.total}`);
 const scene = files.find((f) => f.url.includes('QuantumScene'));
 if (scene) {
