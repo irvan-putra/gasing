@@ -34,4 +34,10 @@ This contains everything you need to run your app locally.
 
 The work on this repository is tracked in its [issues](https://github.com/irvan-putra/gasing/issues).
 
+## Roadmap
+
+- [#1 coverage: measure the page against its source, and the scene on its own line](https://github.com/irvan-putra/gasing/issues/1)
+- [#2 Mutation testing: the gate, the weekly run and the first measurement](https://github.com/irvan-putra/gasing/issues/2)
+
+
 Built with AI assistance (Instinct, Google Gemini (via AI Studio) and others). Not everything has been reviewed by Irvan.
